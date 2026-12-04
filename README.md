@@ -123,6 +123,10 @@
 
 > “Latex 模版需要一定的学习时间和工具进行支持，如果你对格式的要求并不高，可以选择超级简历中比较简洁的模版。”
 
+###### [Tivrin ATS Resume & Negotiation Templates](https://github.com/Tivrin/ats-resume-and-negotiation-templates)
+
+> “MIT 开源的 18 套 ATS 兼容 Markdown / LaTeX / Plaintext 简历模板（覆盖软件/AI、产品/数据、金融、咨询、核心工程与应届生方向），并附带薪资谈判脚本与 STAR+Metrics 面试框架。”
+
 ### 例句
 
 ###### [Awesome Resume - 包含了中英文的简历例句](https://github.com/resumejob/awesome-resume)
